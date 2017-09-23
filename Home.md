@@ -1,1 +1,3 @@
-Welcome to the MoonIce wiki!
+基于 cocos2dx 的横版过关游戏
+
+2012年本科与其他两位同学合作的作品，新手可以参考借鉴。
